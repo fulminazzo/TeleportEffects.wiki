@@ -42,7 +42,7 @@ Basically, if a particle starts from ```90°```, in its next iteration it will b
 Summing up, _X points_ will be equally **divided** along a **circle** that will be translated by [initial-offset](#frominitial-offset-default-value-90) _degrees_ starting from the position of the **player eyes** and of **radius** [initial-distance](#frominitial-distance-default-value-05).
 Then, **every tick** (**duration between an iteration and another**), those particles will be **rotated** by [rotation-angle](#fromrotation-angle-default-value-20),
 their **height** will be **+**[height-increment](#fromheight-increment-default-value-0025) blocks from their previous value, and they will be **closer** to the player.
-After **1/3 *** [duration](#duration-default-value-3) **seconds**, the particles will have reached [final-distance](#fromfinal-distance-default-value-01),
+After **1/3** [duration](#duration-default-value-3) **seconds**, the particles will have reached [final-distance](#fromfinal-distance-default-value-01),
 they will **stop spawning** and [Stage2](#stage2) will begin.
 
 ### Stage2
