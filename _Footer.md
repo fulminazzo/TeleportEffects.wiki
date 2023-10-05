@@ -1,6 +1,6 @@
 [Main Page](https://github.com/Fulminazzo/TeleportEffects)
 |
-[Home](https://github.com/Fulminazzo/TeleportEffects/wiki/home)
+[Home](https://github.com/Fulminazzo/TeleportEffects/Wiki/home)
 |
 [Spigot]
 |
