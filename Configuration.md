@@ -1,4 +1,5 @@
 **Welcome to TeleportEffects wiki!**
+<br>
 In this section we will look over every option provided by the [config.yml file](https://github.com/Fulminazzo/TeleportEffects/blob/master/src/main/resources/config.yml)
 and how to properly use them.
 Before continuing, I will have to actually describe how the plugin works and **how** the various **particle effects are created**.
