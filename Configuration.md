@@ -99,7 +99,7 @@ NOTE: in this example, **Stage4** parameters are exaggerated to better show thei
 - [distance-angle](#todistance-angle-default-value-15): the equivalent to [Stage1 points](#frompoints-default-value-5), this value represents the distance in degrees between one particle and another (in this example ```90```).
   Of course, incrementing the angle will decrement the number of particles (for example ```90°``` corresponds to ```360° / 90° = 4``` points);
 - delta-distance: the distance from one particle and another, calculated using the following formula:
-<br>
+
 ```([to.initial-distance] - [to.final-distance]) / (to.stage4-duration) / 0.05```
 - [initial-distance](#tofinal-distance-default-value-001): the distance from the destination point at which the particles will be spawned (in this example ```0.01``` blocks);
 - [stage4-duration](#tostage4-duration-default-value-01): the duration after which the stage4 should be stopped (in this example ```1.0```).
