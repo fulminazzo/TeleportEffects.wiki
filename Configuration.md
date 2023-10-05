@@ -24,7 +24,7 @@ I hope you can understand at least something, but if you do not, try changing ev
 The **Stage1** is the first stage that appears. This stage lasts for **1/3** of the total [duration](#duration-default-value-3),
 so, by **default**, **1 seconds**.
 <br>
-<img src="https://github.com/Fulminazzo/TeleportEffects/blob/main/images/Stage1.png" alt="Stage 1 Preview">
+<img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage1.png" alt="Stage 1 Preview">
 <br>
 As you can see, many options interest this stage:
 - [particle-type-stage1](#fromparticle-type-stage1-default-value-glow): the type of the particle (in this example ```GLOW```);
@@ -47,7 +47,7 @@ they will **stop spawning** and [Stage2](#stage2) will begin.
 This stage lasts for **2/3** of the total [duration](#duration-default-value-3), 
 so, by **default**, **2 seconds**.
 <br>
-<img src="https://github.com/Fulminazzo/TeleportEffects/blob/main/images/Stage2.png" alt="Stage 2 Preview">
+<img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage2.png" alt="Stage 2 Preview">
 <br>
 This stage uses fewer parameters to function, but they are equally important:
 - [particle-type-stage2](#fromparticle-type-stage2-default-value-glow): the type of the particle (in this example ```GLOW```);
@@ -65,7 +65,7 @@ While the previous two stages are **sequential**, the **third stage** happens **
 This means that it **starts** after **1/3** of the total [duration](#duration-default-value-3), and it has the **same duration** as the **second stage**.
 However, **Stage3** spawns particles not around the player, as previously seen, but **at the teleport destination**.
 <br>
-<img src="https://github.com/Fulminazzo/TeleportEffects/blob/main/images/Stage3.png" alt="Stage 3 Preview">
+<img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage3.png" alt="Stage 3 Preview">
 <br>
 Let's look over the options that affect the particles of this stage:
 - [particle-type-stage1](#toparticle-type-stage1-default-value-smokenormal): the type of the particle (in this example ```SMOKE_NORMAL```);
@@ -83,7 +83,7 @@ At that point, [Stage4](#stage4) will commence.
 ### Stage4
 **Stage4** is the last and less important stage. It is directly linked to [Stage3](#stage3) ending, but it happens **after the teleport** happened (so **past** the [duration](#duration-default-value-3) seconds).
 <br>
-<img src="https://github.com/Fulminazzo/TeleportEffects/blob/main/images/Stage4.png" alt="Stage 4 Preview">
+<img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage4.png" alt="Stage 4 Preview">
 <br>
 NOTE: in this example, **Stage4** parameters are exaggerated to better show their use.
 - [particle-type-stage2](#toparticle-type-stage2-default-value-endrod): the type of the particle (in this example ```END_ROD```);
