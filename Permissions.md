@@ -7,4 +7,4 @@ All the users that have this permission will automatically bypass the teleport c
 This is advised for **admin** or **staff** users.
 
 ## teleporteffects.toggle
-The permission required to execute the command [/toggleteleporteffects](https://github.com/Fulminazzo/TeleportEffects/Wiki/commands#toggleteleporteffects)
+The permission required to execute the command [/toggleteleporteffects](https://github.com/Fulminazzo/TeleportEffects/wiki/commands#toggleteleporteffects)

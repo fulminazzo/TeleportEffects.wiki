@@ -26,7 +26,7 @@ However, since **TeleportEffects** **cancels the teleport** and **re-schedules i
 Some plugins include a ```/teleporthere``` command that, as the name suggests, allows to **teleport a player** to your **current location**.
 While this might be helpful for **admins** and **staffers**, this type of command was **previously broken** from **TeleportEffects**.
 <br>
-Because there is **no link** between a **Teleport Cause** and the **command** that made it possible, **TeleportEffects** now tries to check if the **teleport location overlaps** with the **exact position of a player** that has the [teleporteffects.bypass](https://github.com/Fulminazzo/TeleportEffects/Wiki/permissions#teleporteffectsbypass)
+Because there is **no link** between a **Teleport Cause** and the **command** that made it possible, **TeleportEffects** now tries to check if the **teleport location overlaps** with the **exact position of a player** that has the [teleporteffects.bypass](https://github.com/Fulminazzo/TeleportEffects/wiki/permissions#teleporteffectsbypass)
 permission. 
 If this condition is met, **TeleportEffects** assumes that the player is teleporting to the other user's location, therefore it is highly possible that a ```/teleporthere``` command has been executed, and the **cooldown is removed**.
 <br>
