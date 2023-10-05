@@ -28,7 +28,7 @@ so, by **default**, **1 seconds**.
 <p align="center">
   <img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage1.png" alt="Stage 1 Preview">
 </p>
-<br>
+
 As you can see, many options interest this stage:
 - [particle-type-stage1](#fromparticle-type-stage1-default-value-glow): the type of the particle (in this example ```GLOW```);
 - [points](#frompoints-default-value-5): the number of points to spawn (in this example ```2```);
@@ -53,7 +53,7 @@ so, by **default**, **2 seconds**.
 <p align="center">
   <img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage2.png" alt="Stage 2 Preview">
 </p>
-<br>
+
 This stage uses fewer parameters to function, but they are equally important:
 - [particle-type-stage2](#fromparticle-type-stage2-default-value-glow): the type of the particle (in this example ```GLOW```);
 - [points](#frompoints-default-value-5): the number of points to spawn (in this example ```2```);
@@ -73,7 +73,7 @@ However, **Stage3** spawns particles not around the player, as previously seen, 
 <p align="center">
   <img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage3.png" alt="Stage 3 Preview">
 </p>
-<br>
+
 Let's look over the options that affect the particles of this stage:
 - [particle-type-stage1](#toparticle-type-stage1-default-value-smokenormal): the type of the particle (in this example ```SMOKE_NORMAL```);
 - [distance-angle](#todistance-angle-default-value-15): the equivalent to [Stage1 points](#frompoints-default-value-5), this value represents the distance in degrees between one particle and another (in this example ```90```).
@@ -93,7 +93,7 @@ At that point, [Stage4](#stage4) will commence.
 <p align="center">
   <img src="https://github.com/Fulminazzo/TeleportEffects/blob/master/images/Stage4.png" alt="Stage 4 Preview">
 </p>
-<br>
+
 NOTE: in this example, **Stage4** parameters are exaggerated to better show their use.
 - [particle-type-stage2](#toparticle-type-stage2-default-value-endrod): the type of the particle (in this example ```END_ROD```);
 - [distance-angle](#todistance-angle-default-value-15): the equivalent to [Stage1 points](#frompoints-default-value-5), this value represents the distance in degrees between one particle and another (in this example ```90```).
