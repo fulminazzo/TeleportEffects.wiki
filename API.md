@@ -23,21 +23,36 @@ public class TestPlayer extends TeleportPlayer {
     }
 }
 ```
-All you have to do now is tell your **plugin main class** to use this object instead of the regular one:
+Also you will need a **manager** for your newly created player:
+```java
+package it.fulminazzo.testplugin.Managers;
+
+import it.fulminazzo.teleporteffects.Bukkit.BearPlugin;
+import it.fulminazzo.teleporteffects.Managers.TeleportPlayersManager;
+import it.fulminazzo.testplugin.Objects.TestPlayer;
+
+public class TestPlayersManager extends TeleportPlayersManager<TestPlayer> {
+    public TestPlayersManager(BearPlugin<?, ?> plugin, Class<TestPlayer> customPlayerClass) {
+        super(plugin, customPlayerClass);
+    }
+}
+```
+Finally, you can tell your **plugin main class** to use the custom player and manager instead of the regular one:
 ```java
 package it.fulminazzo.testplugin;
 
 import it.fulminazzo.teleporteffects.Bukkit.Objects.BearPlayer;
 import it.fulminazzo.teleporteffects.TeleportEffects;
+import it.fulminazzo.testplugin.Managers.TestPlayersManager;
 import it.fulminazzo.testplugin.Objects.TestPlayer;
 
-public final class TestPlugin extends TeleportEffects<TestPlayer, BearPlayer> {
-    public TestPlugin(Class<?> playersManager, Class<TestPlayer> playersClass) {
-        super(playersManager, playersClass);
+public class TestPlugin extends TeleportEffects<TestPlayer, BearPlayer> {
+    public TestPlugin() {
+        super(TestPlayersManager.class, TestPlayer.class);
     }
 }
 ```
-**That's it!** You now have a base to create your custom plugin on top of TeleportEffects.
+**That's it!** You now have a base to create your custom plugin on top of **TeleportEffects**.
 <br>
 Remember to **compile TeleportEffects** inside your **plugin** and to **remove it** from the plugins **folder** of your server.
 In Maven:
