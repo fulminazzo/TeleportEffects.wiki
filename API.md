@@ -60,7 +60,7 @@ In Maven:
 <dependency>
     <groupId>it.fulminazzo</groupId>
     <artifactId>TeleportEffects</artifactId>
-    <version>2.0</version>
+    <version>{VERSION}</version>
     <scope>provided</scope>
 </dependency>
 ```

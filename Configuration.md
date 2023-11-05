@@ -6,7 +6,7 @@ Before continuing, I will have to actually describe how the plugin works and **h
 <br>
 Do note though, that the majority of these parameters are _"stats for nerds"_, meaning that the **plugin will work** **without** the need of **configuring** or **editing** these values.
 For many people, [duration](#duration-default-value-3), [teleport-effect](#teleport-effect-default-value-darkness), [particle-type-stage1](#fromparticle-type-stage1-default-value-glow),
-[particle-type-stage2](#fromparticle-type-stage2-default-value-glow), [particle-type-stage3](#toparticle-type-stage1-default-value-smokenormal) and [particle-type-stage4](#toparticle-type-stage2-default-value-endrod)
+[particle-type-stage2](#fromparticle-type-stage2-default-value-glow), [particle-type-stage3](#toparticle-type-stage1-default-value-smokenormal), [particle-type-stage4](#toparticle-type-stage2-default-value-endrod) and [teleporting-messages](#teleporting-messages)
 will be **more than enough** to customize the user experience.
 <br>
 Now that we have that out of the way, let's begin!
@@ -127,6 +127,43 @@ Since there are many [entities that cause a teleport](https://hub.spigotmc.org/j
 in Minecraft, this kind of behaviour created bugs and problems of all kind. 
 Therefore, this option has been created.
 I advise you to **not** change anything in here, unless you have previous experience with TeleportCauses and know what you are doing.
+
+### teleporting-messages
+Since version **3.0**, **TeleportEffects** offers a whole new way of sending messages to the player.
+When a teleport occurs, **four types** of **messages** are now available to be sent:
+[messages](#messages), [titles](#titles), [boss-bar](#boss-bar) and [action-bar](#action-bar)
+
+#### messages
+These are strictly string **messages** that are sent to the player in **chat**.
+If you set the ```every-second``` option to ```true```, they will be sent **every second** during the teleport.
+To disable one (or both) of them, just leave them blank ("").
+
+#### titles
+This section allows to send **titles** and/or **subtitles** to the player.
+If you set the ```every-second``` option to ```true```, they will be sent **every second** during the teleport.
+To disable one (or both) of them, just leave them blank ("").
+
+#### boss-bar
+When this option is enabled, during a teleport a player will receive a **BossBar** that acts as a **countdown** for the teleport.
+If a player moves, they will receive another **BossBar** (specified in ```teleport-cancelled```) with the duration specified in ```teleport-cancelled.duration```.
+You can customize these BossBars as you like, but do keep in mind that in **1.8**
+[colors](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/class-use/BarColor.html), 
+[styles](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/class-use/BarStyle.html) and 
+[flags](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/class-use/BarFlag.html) will **NOT** be available.
+To disable one (or both) of them, just set the title to blank ("").
+
+#### action-bar
+Sends a "progress" **ActionBar** to the player during the teleport.
+Basically, the **ActionBar** acts like a **progress bar** (or **countdown** if ```reverse``` is set to ```true```) coordinated with the teleport times.
+You can specify any ```length``` you want and change both the ```progress-on``` and ```progress-off``` characters,
+as well as the ```progress-cancelled``` for when the player moves before the teleport.
+To disable, you can just set the ```length``` to ```0``` or all the progresses as blank ("");
+
+#### sound
+In this section you can specify which **sounds** should be **played** in certain moments of the **teleport**.
+Note that the sounds provided in [Bukkit Sounds](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
+are **NOT cross-compatible among versions**, therefore you will need to find the correct sound for the version you are working with!
+<br>
 <br>
 ### from.particle-type-stage1 (Default Value: GLOW)
 The particle effect to be played at [Stage1](#stage1).
